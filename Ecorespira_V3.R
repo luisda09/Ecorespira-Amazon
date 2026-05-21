@@ -65,7 +65,7 @@ Mycolors2 <- c(
 #BAC
 ASV.BAC.table <- read.table (file = "BAC_filtered.clusteredTab.traits_original_clean_abun.txt", head = T, row.names = 1)
 Taxonomy.BAC.table <- read.delim ("BAC_filtered.clusteredTab.traits_original_clean_taxa.txt", row.names=1, stringsAsFactors = TRUE)
-Enviromen_table_BAC <- read.delim ("Metadata_ecorespira_BAC_V6_08_25.txt", header = T, row.names=1)
+Enviromen_table_BAC <- read.delim ("Metadata_ecorespira_BAC_V7.txt", header = T, row.names=1)
 
 
 ##### importing bacterial traits ####
@@ -122,7 +122,7 @@ print(Taxonomy.BAC.table_traits2)
 #FUN
 ASV.FUN.table <- read.table (file = "FUN_filtered.clusteredTab.traits_original_clean_abun.txt", head = T, row.names = 1)
 Taxonomy.FUN.table <- read.delim ("FUN_filtered.clusteredTab.traits_original_clean_taxa.txt", row.names=1, stringsAsFactors = TRUE)
-Enviromen_table_FUN <- read.delim ("Metadata_ecorespira_FUN_V6_08_25.txt", header = T, row.names=1)
+Enviromen_table_FUN <- read.delim ("Metadata_ecorespira_FUN_V7.txt", header = T, row.names=1)
 
 ####
 
